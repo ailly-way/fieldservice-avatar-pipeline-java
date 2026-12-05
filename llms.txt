@@ -1,0 +1,19 @@
+# fieldservice-avatar-pipeline-java
+
+> A Java work-order avatar upload, crop, resize, and user update example.
+
+## What this repository proves
+
+User outcome: A compact Java workflow for processing a technician avatar and recording the follow-up boundary.
+Use case: field-service avatars
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc/v1`
+
+Infrai capabilities used: image.upload, image.smart_crop, image.resize, auth.user.update
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/AvatarPolicyTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
